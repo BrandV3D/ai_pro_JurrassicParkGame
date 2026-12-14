@@ -1,2 +1,33 @@
-# ai_pro_JurrassicParkGame
+# Jurassic Park: Night Shift
 
+An unofficial, non-commercial fan-made security-console game built around the PNG screenshots in this folder.
+
+## Play
+
+- **Windows or macOS:** Open `index.html` in a modern browser. Keep `assets.js`, `game.js`, `styles.css`, and the `png` and `jpg` asset folders together.
+- **Local web server:** From this folder, run `python -m http.server 8000`, then open `http://localhost:8000`.
+- **Web hosting:** Publish this folder as a static website. No build step or external JavaScript dependencies are required.
+
+The Google Fonts used for the interface fall back to system fonts when offline.
+
+## Controls
+
+- Start from the title screen with **New Game**, or use **Load Game** to restore the saved shift. The shift has four linked incidents: restore the perimeter, track and contain paddock movement, escort the tour vehicle, then bring the island systems back online. The final debrief records score, shift time, and alerts. Open **Menu** during play to save or return to the title. Saves are kept in this browser; **Exit Game** displays the safe-to-close screen.
+- At the top of **Main Control Bank**, use the six playable terminal timelines: three control-room computers followed by Nedry’s three security workstations. Each has previous/next controls, a scrubber, a play/pause button, an independent loop toggle, and its own replayable mini-game. Type the displayed command, use **Auto-Type** to fill it for you, and press Enter to route relays, scan GIS sectors, follow the tracking grid, review the access log, run diagnostics, or check security nodes; the on-screen controls remain available too. These practice games do not change campaign progress or interrupt screenshot playback. Below them, the **12 square control-room monitors** remain clickable stations; their screenshot feeds animate through adjacent archive frames. Select a monitor to jump to its dedicated mini-game module.
+- **Station Game Modules** has an individual play area for every screen: reroute breakers, run diagnostics, search cameras, sweep the island map, type the blue-console commands, seal the gate, authorize access, acknowledge paddock alerts, track movement, reboot the network, or verify subnets. Each module displays the next command; type it or press **Auto-Type** to animate it into the input, then press Enter to apply it. The on-screen controls remain available too. The blue-screen console pairs its original screenshot with readable terminal text; type each displayed command to reproduce the permission-denied sequence. Each module shows its matching screenshot and changes to related captures as you play; camera selections show their corresponding feed, and reset restores the opening state. The tour-vehicle station follows the navigator's in-car captures.
+- **After-hours Arcade** is an optional, replayable memory challenge. Watch the four tracking-grid pads light up, repeat each growing sequence, and try to clear five rounds. Three lives, a score, streak bonuses, and a session-best score make it a quick challenge separate from campaign progress.
+- The campaign tracker under the park overview always shows the active incident, the exact next task, a **Go to Control** shortcut, completed-task count and percentage, and each incident's status. The priority-response checklist shows the full current incident sequence; the end-of-shift debrief marks campaign completion.
+- Complete each incident with fewer mistakes to earn an award: zero alerts earns gold (+250 points), one or two earns silver (+150), and three or more earns bronze (+75). The final debrief shows all medals; awards are included in browser saves.
+- **New Game** opens the step-by-step tutorial. It explains each required input, highlights the control or command field, scrolls it into view, and advances only after the player completes the action. The tutorial covers all 30 campaign inputs, including breaker and node sequences, camera confirmation, paddock tracking, the three tour stops, the typed blue-console commands, diagnostics, and subnet verification. Use **How to Play** to reopen it, **Show Highlighted Control** to return to the current target, or **×** to close the guide.
+- **New Game** automatically plays the chronological screenshot archive at the selected speed, looping all available screenshots without black transition frames. The campaign is always player-controlled; complete each station mini-game and route step yourself. Use **Screenshots / Pause** in the top bar (or on the debrief) to pause or resume archive playback; manual archive controls pause playback so they do not compete.
+- The entire monitor cards can be clicked or keyboard-activated. Click the incident checklist, overview metrics, system cards, field-highlight caption, or archive image to jump to the related station or advance the display.
+- In **Tour vehicle**, type `navigate east gate`, `navigate paddock junction`, and `navigate visitor center` (or use **Auto-Type**) in order to guide the evacuation vehicle, or select each lit waypoint on the map. The moving cursor, vehicle marker, route, and in-car screenshot animation respond to your commands or clicks.
+- Click **Animate** (or the arrow buttons) beside the navigator to play or step through the original in-car screen captures.
+- Complete the four linked incidents in order. Type the displayed commands for the blue console, island diagnostics, and park subnet. Wrong control sequences or route choices reduce containment integrity; score, elapsed shift time, and alerts are tracked.
+- Use **Play sequence**, the timeline, or the left/right arrow keys to browse the screenshot archive in timestamp order. Black transition frames are skipped. Enable **Loop** beside the playback controls to repeat a manually played archive; autoplay continues looping as before. Choose a playback speed with the menu.
+- Use **Save** beside the archive playback controls to download the current screenshot. Select an image's expand icon to open it fullscreen and use **Save Image** to download that image; this works for the archive, terminal, station, vehicle, and hero images. Press **Esc**, select the backdrop, or choose **Close** to return.
+- Press **Space** to play or pause.
+- Use **Next field view** to rotate through a small selection of island highlights.
+- **Reset drill** starts the four-incident campaign over. The title menu also offers **Play Again** after the debrief.
+
+`assets.js` is the chronological manifest for the screenshots. Screen/archive frames load from `png`. Six selected field highlights load from their compressed `_result.jpg` counterparts in `jpg`; the corresponding PNG copies are not needed.
